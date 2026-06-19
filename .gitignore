@@ -1,0 +1,6 @@
+airflow/spark-3.5.3-bin-hadoop3.tgz
+logs/
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
